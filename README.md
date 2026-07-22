@@ -69,6 +69,7 @@ Contributions welcome. Add links through [pull requests](https://github.com/pka/
 * [GDAL](https://github.com/georust/gdal) - Bindings for the Geographic Data Abstraction Library (GDAL) for reading and writing raster and vector GIS files.
 * [GeoZero](https://github.com/georust/geozero) - Zero-Copy reading and writing of geospatial data.
 * [GeoJSON](https://github.com/georust/geojson) - Work with GeoJSON files.
+* [typed-geojson](https://github.com/johncarmack1984/typed-geojson) - Strongly-typed, generic Feature/FeatureCollection layered over the geojson crate, with optional geo-types conversions and @types/geojson-assignable TypeScript export.
 * [GPX](https://github.com/georust/gpx) - Work with GPS files.
 * [kml](https://github.com/georust/kml) - Rust support for reading and writing KML.
 * [GeoTIFF](https://github.com/georust/geotiff) - Work with GeoTIFF raster files.
