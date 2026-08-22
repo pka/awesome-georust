@@ -134,6 +134,7 @@ More crates based on [osmpbfreader-rs](https://crates.io/crates/osmpbfreader/rev
 * [Hecate](https://github.com/mapbox/Hecate) - Fast Geospatial Feature Storage API.
 * [BBOX services](https://github.com/bbox-services/bbox) - Composable spatial services.
 * [MVT Server](https://github.com/mvt-proj/mvt-rs) - Simple and high-speed vector tile server with a built-in web-based admin interface.
+* [TerraServe](https://github.com/terraops-org/TerraServe) - Clean-room WMS/WMTS/TMS/MVT tile server reading Cloud-Optimized GeoTIFFs and PostGIS, no GDAL/MapServer dependency.
 
 ### Map rendering
 * [osm-renderer](https://github.com/dfyz/osm-renderer) - OpenStreetMap raster tile renderer.
