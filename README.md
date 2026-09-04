@@ -45,6 +45,7 @@ Contributions welcome. Add links through [pull requests](https://github.com/pka/
 * [flat-projection](https://github.com/Turbo87/flat-projection-rs) - Fast geodesic distance approximations via flat surface projection.
 * [sguaba](https://github.com/helsing-ai/sguaba) - Types for points and vectors in coordinate spaces and transformations based on rigid body transforms.
 * [geocentric-rs](https://github.com/ciscorn/geocentric-rs) - Conversion between geodetic (geographic) and geocentric (cartesian) coordinates.
+* [PurRDF Geo](https://crates.io/crates/purrdf-geo) - Pure-Rust GeoSPARQL 1.1 functions and query-rewrite relations over exact rational geometry, with deterministic DE-9IM topology and WKT/GeoJSON support.
 
 ### Spatial index / Partioning
 * [rstar](https://github.com/georust/rstar) - R\*-tree library for the rust ecosystem.
