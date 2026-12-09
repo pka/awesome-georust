@@ -149,6 +149,7 @@ More crates based on [osmpbfreader-rs](https://crates.io/crates/osmpbfreader/rev
 * [Karttapullautin](https://github.com/karttapullautin/karttapullautin) - A fast and accurate map generator from classified LiDAR data.
 * [SedonaDB](https://github.com/apache/sedona-db) - Single-node analytical database engine with geospatial as the first-class citizen.
 * [Vector Tile Builder](https://github.com/ShogoHirasawa/web-vector-tile-maker) - Web application for generating vector tiles in the browser
+* [Atlas](https://github.com/zeSchlausKwab/atlas) - Self-hosted map stack compiling OSM PBFs into immutable `.atlas` v4 archives with family-rooted Merkle trees, Rust/WASM WebGL2 3D rendering, offline MLD/CRP routing, spatial analysis, and static HTTPS or FIPS mesh delivery.
 
 ## Watchlist
 
